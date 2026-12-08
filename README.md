@@ -5,7 +5,7 @@
 ## Professional projects:
 
 * [California Housing Data Explorer](https://daguilarc.github.io/CalAPR-A2/)
-* [QuickBooks Automation for Sole Proprietors (sandbox testing, BYOKeys)](https://github.com/daguilarc/qbo_sole_close)
+* [QuickBooks Year-End Close for Sole Proprietors (sandbox testing, BYOKeys)](https://github.com/daguilarc/qbo_sole_close)
 * [Python+Excel Bookkeeping Tools](https://github.com/daguilarc/pyexcel)
 
 ## Personal projects:
