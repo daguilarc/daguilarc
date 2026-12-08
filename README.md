@@ -11,4 +11,4 @@
 ## Personal projects:
 * [Frogg3rs, a randomizable noise synthesizer](https://daguilarc.github.io/frogg3rs/)
 * [Stasis Coruption Helix](https://daguilarc.github.io/stasis-corruption-helix/), a visualizer for the [composition](https://diegomanuel.bandcamp.com/album/stasis-corruption-helix) of the same name
-* [Digitakt Elektron sample reordering](https://github.com/daguilarc/digitakt_reorder)
+* [Elektron Digitakt sample reordering](https://github.com/daguilarc/digitakt_reorder)
