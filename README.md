@@ -6,7 +6,7 @@
 
 * [California Housing Data Explorer](https://daguilarc.github.io/CalAPR-A2/)
 * [QuickBooks Year-End Close for Sole Proprietors (sandbox testing, BYOKeys)](https://github.com/daguilarc/qbo_sole_close)
-* [Python+Excel Bookkeeping Tools](https://github.com/daguilarc/pyexcel)
+* [Python+Excel Data Cleanup+Analysis Tools](https://github.com/daguilarc/pyexcel)
 
 ## Personal projects:
 * [Frogg3rs, a randomizable noise synthesizer](https://daguilarc.github.io/frogg3rs/)
